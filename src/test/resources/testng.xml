@@ -1,0 +1,36 @@
+<suite name="Cross Browser Testing Suite" parallel="tests" thread-count="3">
+   
+    
+    
+    <!-- Chrome Test -->
+    <test name="Chrome Test">
+        <parameter name="browser" value="chrome" />
+        <parameter name="os" value="Windows" />
+        <classes>
+          <!--   <class name="testCases.TC_001_AccountRegistrationTest" />-->
+            <!-- <class name="testCases.TC002_LoginTest" />--> 
+             <class name="testCases.TC003_LoginDDT" />
+        </classes>
+    </test>
+
+    <!-- Firefox Test 
+    <test name="Firefox Test">
+        <parameter name="browser" value="firefox" />
+        <parameter name="os" value="Windows" />
+        <classes>
+            <class name="testCases.TC_001_AccountRegistrationTest" />
+        </classes>
+    </test>
+    
+     Edge Test 
+    <test name="Edge Test">
+        <parameter name="browser" value="edge" />
+        <parameter name="os" value="Windows" />
+        <classes>
+            <class name="testCases.TC_001_AccountRegistrationTest" />
+        </classes>
+    </test>
+    
+-->
+
+</suite>

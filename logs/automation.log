@@ -1,0 +1,30 @@
+2025-08-18 16:58:09 INFO  TC_001_AccountRegistrationTest:15 - ********* Starting AccountRegistartion Test ************
+2025-08-18 16:58:09 INFO  TC_001_AccountRegistrationTest:19 - Logged into My account 
+2025-08-18 16:58:10 INFO  TC_001_AccountRegistrationTest:21 - Clicked into Register button 
+2025-08-18 16:58:13 INFO  TC_001_AccountRegistrationTest:26 -  Customer Details 
+2025-08-18 16:58:19 INFO  TC_001_AccountRegistrationTest:37 - Validating expected msg
+2025-08-18 16:58:19 INFO  TC_001_AccountRegistrationTest:48 - ******** Finished TC001 AccountRegistartion Test*************
+2025-08-18 16:58:24 INFO  TC002_LoginTest:16 - ************TC002 Started ***************
+2025-08-18 16:58:27 INFO  TC002_LoginTest:41 - *******************Finished TC002*****************
+2025-08-18 16:58:34 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 16:58:36 INFO  TC003_LoginDDT:70 - **********TC003 finished ***********8
+2025-08-18 16:58:37 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 16:58:39 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 16:58:41 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 16:58:44 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 16:58:47 INFO  TC003_LoginDDT:70 - **********TC003 finished ***********8
+2025-08-18 17:12:55 INFO  TC_001_AccountRegistrationTest:15 - ********* Starting AccountRegistartion Test ************
+2025-08-18 17:12:55 INFO  TC_001_AccountRegistrationTest:19 - Logged into My account 
+2025-08-18 17:12:56 INFO  TC_001_AccountRegistrationTest:21 - Clicked into Register button 
+2025-08-18 17:12:57 INFO  TC_001_AccountRegistrationTest:26 -  Customer Details 
+2025-08-18 17:13:01 INFO  TC_001_AccountRegistrationTest:37 - Validating expected msg
+2025-08-18 17:13:01 INFO  TC_001_AccountRegistrationTest:48 - ******** Finished TC001 AccountRegistartion Test*************
+2025-08-18 17:13:06 INFO  TC002_LoginTest:16 - ************TC002 Started ***************
+2025-08-18 17:13:11 INFO  TC002_LoginTest:41 - *******************Finished TC002*****************
+2025-08-18 17:13:18 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 17:13:21 INFO  TC003_LoginDDT:70 - **********TC003 finished ***********8
+2025-08-18 17:13:21 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 17:13:23 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 17:13:27 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 17:13:31 INFO  TC003_LoginDDT:18 - **************TC003 Started *************
+2025-08-18 17:13:34 INFO  TC003_LoginDDT:70 - **********TC003 finished ***********8

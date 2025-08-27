@@ -1,0 +1,29 @@
+<suite name="Grouped Test Suite">
+
+
+<listeners>
+        <listener class-name="utilities.ExtentReportManager" />
+    </listeners>
+
+
+    <!-- Smoke Test Group -->
+    <test name="Group Tests">
+        <groups>
+            <run>
+               <!-- For All <include name="master"/>--> 
+                <include name="sanity"/>
+                <include name="regression"/>
+               <include name="datadriven"/> 
+              <!-- <exclude name ="">-->
+            </run>
+        </groups>
+        
+          <parameter name="browser" value="chrome" />
+        <parameter name="os" value="Windows" />
+        <classes>
+            <class name="testCases.TC_001_AccountRegistrationTest"/>
+            <class name="testCases.TC002_LoginTest"/>
+              <class name="testCases.TC003_LoginDDT"/> 
+        </classes>
+    </test>
+</suite>
